@@ -1,0 +1,20 @@
+# Python ve sanal ortam dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# Çevre değişkenleri ve hassas bilgiler (ÇOK ÖNEMLİ!)
+.env
+
+# Veritabanı ve RAG kalıntıları
+.chroma/
+*.db
+chroma/
+
+# Test dosyaları ve PDF'ler
+*.pdf
+.tempmediaStorage/

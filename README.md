@@ -64,5 +64,3 @@ streamlit run app.py
 Tarayıcınızda otomatik olarak `http://localhost:8501` adresi açılacaktır.
 
 ---
-
-*Bu proje, modern LLM ekosistemi, RAG mimarileri ve MLOps standartları göz önüne alınarak bir AI Engineer portföyü için geliştirilmiştir.*

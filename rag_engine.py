@@ -1,4 +1,4 @@
-# careerAsistant/rag_engine.py
+# careerAssistant/rag_engine.py
 import os
 from langchain_community.document_loaders import PyPDFLoader
 from langchain_text_splitters import RecursiveCharacterTextSplitter

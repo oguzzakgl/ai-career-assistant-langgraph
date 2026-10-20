@@ -1,10 +1,10 @@
-# careerAsistant/agents.py
+# careerAssistant/agents.py
 from pydantic import BaseModel, Field
 from langchain_core.output_parsers import PydanticOutputParser, StrOutputParser
 from langchain_google_genai import ChatGoogleGenerativeAI
-from careerAsistant.state import CareerState
-from careerAsistant.prompts import CV_ANALISTI_PROMPT, YOL_HARITASI_PROMPT
-from careerAsistant.rag_engine import hazirla_retriever
+from careerAssistant.state import CareerState
+from careerAssistant.prompts import CV_ANALISTI_PROMPT, YOL_HARITASI_PROMPT
+from careerAssistant.rag_engine import hazirla_retriever
 
 # Global LLM ve Parser tanımlamaları
 llm = ChatGoogleGenerativeAI(model="gemini-2.5-flash", temperature=0.2)

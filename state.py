@@ -1,4 +1,4 @@
-# careerAsistant/state.py
+# careerAssistant/state.py
 from typing import Annotated, TypedDict
 from typing_extensions import TypedDict
 

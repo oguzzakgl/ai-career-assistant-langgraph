@@ -1,4 +1,4 @@
-# careerAsistant/main.py
+# careerAssistant/main.py
 from dotenv import load_dotenv
 # 📌 API Key'lerin diğer modüllerdeki (rag_engine vb.) importlar tetiklenmeden önce yüklenmesi şarttır:
 load_dotenv()
@@ -14,7 +14,7 @@ register(project_name="career-assistant")
 LangChainInstrumentor().instrument()
 
 import os
-from careerAsistant.graph import kur_kariyer_grafigi
+from careerAssistant.graph import kur_kariyer_grafigi
 
 
 # API Key check

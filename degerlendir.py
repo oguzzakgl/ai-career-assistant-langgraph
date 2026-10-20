@@ -1,4 +1,4 @@
-# careerAsistant/degerlendir.py
+# careerAssistant/degerlendir.py
 from dotenv import load_dotenv
 # API key'lerin ilk olarak yüklenmesi zorunludur:
 load_dotenv()
@@ -22,8 +22,8 @@ if "GEMINI_API_KEY" in os.environ and "GOOGLE_API_KEY" not in os.environ:
     os.environ["GOOGLE_API_KEY"] = os.environ["GEMINI_API_KEY"]
 
 # RAG ve Grafiği çalıştırmak için gerekli importlar
-from careerAsistant.graph import kur_kariyer_grafigi
-from careerAsistant.rag_engine import hazirla_retriever
+from careerAssistant.graph import kur_kariyer_grafigi
+from careerAssistant.rag_engine import hazirla_retriever
 
 def calistir_degerlendirme():
     print("1. Ajan akisi tetikleniyor ve veriler toplaniyor...")

@@ -1,4 +1,4 @@
-# careerAsistant/prompts.py
+# careerAssistant/prompts.py
 from langchain_core.prompts import ChatPromptTemplate
 
 # CV ve İş İlanı Analiz promptu şablonu

@@ -1,4 +1,4 @@
-# careerAsistant/app.py
+# careerAssistant/app.py
 import os
 import tempfile
 from dotenv import load_dotenv
@@ -9,7 +9,7 @@ if "GEMINI_API_KEY" in os.environ and "GOOGLE_API_KEY" not in os.environ:
     os.environ["GOOGLE_API_KEY"] = os.environ["GEMINI_API_KEY"]
 
 import streamlit as st
-from careerAsistant.graph import kur_kariyer_grafigi
+from careerAssistant.graph import kur_kariyer_grafigi
 
 # Sayfa yapılandırması
 st.set_page_config(

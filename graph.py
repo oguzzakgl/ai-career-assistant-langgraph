@@ -1,7 +1,7 @@
-# careerAsistant/graph.py
+# careerAssistant/graph.py
 from langgraph.graph import StateGraph, END
-from careerAsistant.state import CareerState
-from careerAsistant.agents import analiz_et_cv_ve_ilan, olustur_yol_haritasi
+from careerAssistant.state import CareerState
+from careerAssistant.agents import analiz_et_cv_ve_ilan, olustur_yol_haritasi
 
 def kur_kariyer_grafigi():
     """
